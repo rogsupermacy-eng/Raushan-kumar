@@ -4,7 +4,7 @@ int main() {
 
 
 
-    int a;
+    int l;
     cout<<"enter length = " ;
     cin>>l;
 
